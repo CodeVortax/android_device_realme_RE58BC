@@ -142,7 +142,4 @@
         <name>vendor.sprd.hardware.network</name>
         <fqname>INetworkControl/default</fqname>
     </hal>
-    <sepolicy>
-        <version>33.0</version>
-    </sepolicy>
 </manifest>

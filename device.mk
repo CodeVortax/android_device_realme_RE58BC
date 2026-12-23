@@ -7,7 +7,7 @@ PRODUCT_VIRTUAL_AB_OTA := true
 PRODUCT_FULL_TREBLE_OVERRIDE := true
 AB_OTA_UPDATER := true
 
-$(call inherit-product-if-exists, vendor/realme/RE58BC/RE58BC-vendor.mk)
+$(call inherit-product, vendor/realme/RE58BC/RE58BC-vendor.mk)
 
 # Display
 TARGET_SCREEN_WIDTH := 720

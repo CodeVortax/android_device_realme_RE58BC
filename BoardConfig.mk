@@ -70,7 +70,6 @@ AB_OTA_PARTITIONS += boot init_boot vendor_boot dtbo vbmeta vbmeta_system vbmeta
 
 # Treble / API
 BOARD_SHIPPING_API_LEVEL := 33
-PRODUCT_SHIPPING_API_LEVEL := 33
 BOARD_VNDK_VERSION := current
 
 # AVB
@@ -116,3 +115,4 @@ BOARD_AVB_VBMETA_PRODUCT_ROLLBACK_INDEX_LOCATION := 3
 
 # Bootconfig (from stock vendor_boot)
 BOARD_BOOTCONFIG += androidboot.hardware=ums9230_hulk androidboot.dtbo_idx=0
+BOARD_PREBUILT_DTBIMAGE_DIR := $(DEVICE_PATH)/prebuilt/dtbs

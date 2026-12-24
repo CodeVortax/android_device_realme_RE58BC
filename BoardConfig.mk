@@ -101,6 +101,7 @@ TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/vendor_ramdisk/recovery.fstab
 BOARD_INIT_BOOT_HEADER_VERSION := 4
 BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/dtbo.img
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/vintf/compat_matrix.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := $(DEVICE_PATH)/vintf/framework_compatibility_matrix.xml
 
 # AVB chain (stock layout: system+system_ext -> vbmeta_system, product -> vbmeta_product)
 BOARD_AVB_VBMETA_SYSTEM := system system_ext
